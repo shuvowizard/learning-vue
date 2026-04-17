@@ -21,6 +21,10 @@ export default {
             this.isUserLoggedIn = false;
         },
     },
+
+    mounted() {
+        console.log("Header Mounted");
+    }
 }
 
 </script>
