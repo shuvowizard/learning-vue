@@ -6,6 +6,7 @@ import Form from './components/Form.vue';
 import MultiStepForm from './components/MultiStepForm.vue';
 import ApiData from './components/ApiData.vue';
 import CardList from './components/CardListRendering.vue';
+import EvenRendering from './components/EvenRendering.vue';
 
 export default {
   components: {
@@ -15,6 +16,7 @@ export default {
     MultiStepForm,
     ApiData,
     CardList,
+    EvenRendering,
   },
 
   data() {
@@ -34,18 +36,23 @@ export default {
 
 <template>
   <!-- <ConditionalRendering /> -->
+
   <!-- <button @click="toggleHeader">Toggle Header</button> <br />
   <Header v-if="showHeader" />
   <Form v-show="showForm" /> -->
+
   <!-- <div v-show="showForm">
     <Form />
   </div> -->
-  <MultiStepForm /> <br />
-  <ApiData />
 
-  <div v-for="number in 3">
+  <MultiStepForm /> <br />
+  <ApiData /> <br>
+
+  <!-- <div v-for="number in 3">
     <CardList />
-  </div>
+  </div> -->
+
+  <EvenRendering />
 
 </template>
 
