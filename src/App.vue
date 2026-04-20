@@ -7,6 +7,7 @@ import MultiStepForm from './components/MultiStepForm.vue';
 import ApiData from './components/ApiData.vue';
 import CardList from './components/CardListRendering.vue';
 import EvenRendering from './components/EvenRendering.vue';
+import FormHandling from './components/FormHandling.vue';
 
 export default {
   components: {
@@ -17,6 +18,7 @@ export default {
     ApiData,
     CardList,
     EvenRendering,
+    FormHandling,
   },
 
   data() {
@@ -52,7 +54,8 @@ export default {
     <CardList />
   </div> -->
 
-  <EvenRendering />
+  <!-- <EvenRendering /> -->
+  <FormHandling />
 
 </template>
 
