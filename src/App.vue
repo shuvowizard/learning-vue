@@ -8,6 +8,9 @@ import ApiData from './components/ApiData.vue';
 import CardList from './components/CardListRendering.vue';
 import EvenRendering from './components/EvenRendering.vue';
 import FormHandling from './components/FormHandling.vue';
+import Counter from './components/hocks/Counter.vue';
+import LifecycleHooks from './components/hocks/LifeCycleHooks.vue';
+
 
 export default {
   components: {
@@ -19,12 +22,15 @@ export default {
     CardList,
     EvenRendering,
     FormHandling,
+    Counter,
+    LifecycleHooks,
   },
 
   data() {
     return {
       showForm: false,
       showHeader: false,
+      showCounter: false,
     };
   },
 
@@ -47,15 +53,21 @@ export default {
     <Form />
   </div> -->
 
-  <MultiStepForm /> <br />
-  <ApiData /> <br>
+  <!-- <MultiStepForm /> <br /> -->
+  <!-- <ApiData /> <br> -->
 
   <!-- <div v-for="number in 3">
     <CardList />
   </div> -->
 
   <!-- <EvenRendering /> -->
-  <FormHandling />
+  <!-- <FormHandling /> -->
+   
+  <!-- <Counter v-if="showCounter" /> -->
+  <!-- <button @click="showCounter = !showCounter">TOGGLE</button> -->
+
+  <LifecycleHooks />
+
 
 </template>
 
