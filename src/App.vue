@@ -10,6 +10,7 @@ import EvenRendering from './components/EvenRendering.vue';
 import FormHandling from './components/FormHandling.vue';
 import Counter from './components/hocks/Counter.vue';
 import LifecycleHooks from './components/hocks/LifeCycleHooks.vue';
+import Watchers from './components/watchers/Watchers.vue';
 
 
 export default {
@@ -24,6 +25,7 @@ export default {
     FormHandling,
     Counter,
     LifecycleHooks,
+    Watchers,
   },
 
   data() {
@@ -66,7 +68,9 @@ export default {
   <!-- <Counter v-if="showCounter" /> -->
   <!-- <button @click="showCounter = !showCounter">TOGGLE</button> -->
 
-  <LifecycleHooks />
+  <!-- <LifecycleHooks /> -->
+
+  <Watchers />
 
 
 </template>
