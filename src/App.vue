@@ -12,6 +12,7 @@ import Counter from './components/hocks/Counter.vue';
 import LifecycleHooks from './components/hocks/LifeCycleHooks.vue';
 import Watchers from './components/watchers/Watchers.vue';
 import DataPassingProps from './components/DataPassingProps.vue';
+import TodoApp from './components/TodoApp.vue';
 
 
 export default {
@@ -28,6 +29,7 @@ export default {
     LifecycleHooks,
     Watchers,
     DataPassingProps,
+    TodoApp,
   },
 
   data() {
@@ -87,7 +89,7 @@ export default {
 
   <!-- <Watchers /> -->
 
-  <div v-for="post in posts" :key="post.id">
+  <!-- <div v-for="post in posts" :key="post.id">
     <DataPassingProps 
     :id="post.id" 
     :title="post.title"
@@ -96,7 +98,9 @@ export default {
     :posts="posts" />
   </div>
   
-  <button @click="addPost">Add Post</button>
+  <button @click="addPost">Add Post</button> -->
+
+  <TodoApp />
 
 
 </template>
