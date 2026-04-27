@@ -13,6 +13,7 @@ import LifecycleHooks from './components/hocks/LifeCycleHooks.vue';
 import Watchers from './components/watchers/Watchers.vue';
 import DataPassingProps from './components/DataPassingProps.vue';
 import TodoApp from './components/TodoApp.vue';
+import DynamicSlot from './components/DynamicSlot.vue'
 
 
 export default {
@@ -30,6 +31,7 @@ export default {
     Watchers,
     DataPassingProps,
     TodoApp,
+    DynamicSlot,
   },
 
   data() {
@@ -100,7 +102,9 @@ export default {
   
   <button @click="addPost">Add Post</button> -->
 
-  <TodoApp />
+  <!-- <TodoApp /> -->
+
+  <DynamicSlot />
 
 
 </template>
