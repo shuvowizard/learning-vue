@@ -14,6 +14,7 @@ import Watchers from './components/watchers/Watchers.vue';
 import DataPassingProps from './components/DataPassingProps.vue';
 import TodoApp from './components/TodoApp.vue';
 import DynamicSlot from './components/DynamicSlot.vue'
+import DynamicInput from './components/DynamicInput.vue';
 
 
 export default {
@@ -32,6 +33,7 @@ export default {
     DataPassingProps,
     TodoApp,
     DynamicSlot,
+    DynamicInput
   },
 
   data() {
@@ -104,7 +106,9 @@ export default {
 
   <!-- <TodoApp /> -->
 
-  <DynamicSlot />
+  <!-- <DynamicSlot /> -->
+
+  <DynamicInput />
 
 
 </template>
